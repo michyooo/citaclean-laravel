@@ -72,6 +72,7 @@ RUN chmod +x /usr/local/bin/citaclean-entrypoint \
         bootstrap/cache \
     && chown -R www-data:www-data storage bootstrap/cache \
     && chmod -R ug+rwX storage bootstrap/cache \
+    && rm -f bootstrap/cache/packages.php bootstrap/cache/services.php \
     && php artisan package:discover --ansi \
     && php artisan view:cache
 
