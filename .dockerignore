@@ -1,0 +1,17 @@
+.env
+.env.*
+.git
+.vercel
+.claude
+.mcp.json
+boost.json
+vendor
+node_modules
+public/build
+public/hot
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/testing/*
+storage/framework/views/*
+database/*.sqlite

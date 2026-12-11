@@ -27,7 +27,7 @@ return [
         |
         */
 
-        'public' => env('PUBLIC*FILESYSTEM_DRIVER', 'local') === '*3'
+        'public' => env('PUBLIC_FILESYSTEM_DRIVER', 'local') === 's3'
             ? [
                 'driver' => 's3',
                 'key' => env('AWS_ACCESS_KEY_ID'),
