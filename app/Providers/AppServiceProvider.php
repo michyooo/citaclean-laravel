@@ -2,6 +2,8 @@
 
 namespace App\Providers;
 
+use App\Filesystem\SupabaseS3Filesystem;
+use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -19,6 +21,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        Storage::extend(
+            'supabase-s3',
+            fn ($app, array $config) => (new SupabaseS3Filesystem)->create($config)
+        );
     }
 }
